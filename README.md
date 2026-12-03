@@ -12,6 +12,22 @@
 </p>
 <!-- AUTO:STATUS:END -->
 
+> ### 📅 The first release is out: the year 2026
+> From now on, we plan a new release **every quarter**. The next one is planned for **January 2027**.
+
+### 🔔 How to get new releases automatically
+
+It is free. You need a [GitHub account](https://github.com/signup).
+
+1. Sign in to GitHub and open [this page](https://github.com/alexeykrol/AI_report) on a computer.
+2. Click the **Watch** button at the top right.
+3. Choose **Custom**.
+4. Check the **Releases** box and click **Apply**.
+
+That's all: GitHub will tell you when a new release comes out. To get the news by email, turn on email in your [notification settings](https://github.com/settings/notifications).
+
+**No GitHub account?** Add this address to any RSS reader: `https://github.com/alexeykrol/AI_report/releases.atom`
+
 ## Read the report
 
 | I have… | Open this |
@@ -60,8 +76,6 @@ Click a picture to see it large. You may use any of them in your story: just cre
 <!-- AUTO:IMAGES:END -->
 
 ## 📦 All releases and files
-
-🔔 To hear about new releases, click **Watch → Custom → Releases** at the top of the GitHub page.
 
 <!-- AUTO:RELEASES:START -->
 ### 2026
