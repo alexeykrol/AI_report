@@ -24,12 +24,12 @@
 
 | | What changed | Why it matters |
 |:---:|---|---|
-| 💰 | **$400 billion → about $730 billion.** Yearly spending by the biggest tech companies on data centers and equipment. The 2026 number is their plan, and it covers four companies instead of five. | AI is now one of the biggest construction projects on Earth. |
+| 💰 | **$400 billion → about $730 billion.** Yearly spending by the biggest tech companies on data centers and equipment. The 2026 number is their plan, and it covers four companies instead of five. | AI now has an industry-size budget. |
 | ⏱️ | **1 hour → up to 27 hours.** The length of a human task that AI finishes half the time in METR tests. The two tests used different tasks. | AI is being trusted with bigger jobs. But "half the time" is not "reliably". |
 | 🧑‍💻 | **61% of Americans aged 18–64** use generative AI. A year ago it was 54.5%. | It is an everyday tool now. |
-| 🌱 | **−4.2% in a year.** Jobs of people aged 22–25 in the work most exposed to AI. | Newcomers may be hit first. The cause is not proven. |
+| 🌱 | **−4.2% in a year.** Employment of people aged 22–25 in the U.S. jobs most exposed to AI. | Newcomers may be hit first. The cause is not proven. |
 | ⚡ | **40 of 41** local votes on new data centers in the U.S. went against them (preliminary count). | People are pushing back. |
-| 🚕 | **15 metro areas** with Waymo robotaxis, three times more than a year ago, says Waymo. | AI is driving out into the streets. |
+| 🚕 | **15 metro areas** with Waymo robotaxis, three times as many as a year ago, says Waymo. | AI is driving out into the streets. |
 
 ## 🧭 The main idea
 
