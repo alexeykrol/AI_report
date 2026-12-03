@@ -2,7 +2,7 @@
 
 # Реестр источников
 
-**Автор: Алексей Кроль**
+**Автор: Алексей Крол**
 
 Срез: 2 декабря 2026 года. Номера совпадают с досье. Все источники англоязычные.
 
@@ -27,20 +27,20 @@
 | 15 | ✓ | Pew Research Center, 17.06.2026 — [How Americans' opinions and use of AI differ by age](https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/) | Доля пользователей чат-ботов по возрастам; 33% → 49% |
 | 16 | ✓ | Gallup, 16.11.2026 — [AI changing how employees spend time at work](https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx) | Использование ИИ работниками: 23% → 32%, ежедневно 10% → 16% |
 | 17 | ✓ | US Census Bureau, 26.05.2026 — [AI use by businesses](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html) | 19,8% предприятий США; 37% у крупных; диапазон 17–20% |
-| 18 | ✓ | McKinsey, 25.08.2026 — [The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) | Около 90% организаций; 51% → 56% в трёх функциях; вклад в прибыль 37% без изменений |
+| 18 | ✓ | McKinsey, 25.08.2026 — [The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) | Около 90% организаций; 51% → 56% в трёх и более функциях; вклад в прибыль 37% без изменений |
 | 19 | ✓ | Stanford HAI, 13.04.2026 — [AI Index Report 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report); [глава 2](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf); [глава 4](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf); [12 выводов](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) | Разрыв США и Китая 2,7% на март 2026; закрытые и открытые 0,5% → 3,3%; DeepSeek-R1; олимпиада; роботы 12%; 88% организаций |
 | 20 | ✓ | Challenger, Gray & Christmas, 05.11.2026 — [October Layoffs at Three-Year Low](https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/) | 121 401 и 617 189 за январь–октябрь 2026; −44%; 1 265 в октябре |
 | 21 | ✓ | Challenger, 08.01.2026 — [2025 Year-End Report](https://www.challengergray.com/blog/2025-year-end-challenger-report-highest-q4-layoffs-since-2008-lowest-ytd-hiring-since-2010/) | 54 836 за весь 2025 год; 1 206 374 всех сокращений |
 | 22 | ◐ | Challenger, 06.11.2025 — [October 2025 Report](https://www.challengergray.com/wp-content/uploads/2025/11/Challenger-Report-October-2025.pdf) (число 48 414 подтверждено пересказами Fortune и CFO Dive) | 48 414 за январь–октябрь 2025; 1 099 500 всех сокращений |
 | 23 | ◐ | Challenger, 04.06.2026 — [May 2026 Report](https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf) (число 38 579 подтверждено пересказами CFO Dive и Fox Business) | 38 579 в мае 2026 — месячный рекорд |
 | 24 | ✓ | Challenger — [календарь публикаций 2026](https://www.challengergray.com/blog/2026-challenger-job-cut-report-release-calendar/) | Даты выхода отчётов: 3 декабря и 7 января |
-| 25 | ✓ | Stanford Digital Economy Lab, ноябрь 2026 — [The AI Economic Indicators](https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf) | Занятость 22–25-летних −4,2%; 22–34 года −2,2%; 35+ +0,4%; нет признаков перестройки экономики |
+| 25 | ✓ | Stanford Digital Economy Lab, ноябрь 2026 — [The AI Economic Indicators](https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf) | Занятость 22–25-летних −4,2%; 22–34 года −2,2%; 35+ +0,4%; признаков перестройки всей экономики пока мало |
 | 26 | ✓ | Report AI, 16.11.2026 — [State of AI Work 2026](https://report-ai.org/indexes/state-of-ai/state-of-ai-work/) (вторичная сводка данных Indeed) | Доля вакансий с упоминанием ИИ 4,44% → 7,34%; индекс вакансий разработчиков 67,3 → 81,6 |
 | 27 | ✓ | WEF, январь 2025 — [Future of Jobs Report 2025: Jobs outlook](https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook) | 170 млн создаваемых и 92 млн исчезающих рабочих мест к 2030 |
 | 28 | ✓ | OpenAI, 08.09.2026 — [Navier–Stokes](https://openai.com/index/navier-stokes-solution/) | Суть результата по Навье–Стокса; внутренняя система сильнее GPT-6 Astra; формализация |
 | 29 | ✓ | Clay Mathematics Institute, 11.09.2026 — [заявление](https://www.claymath.org/news/navier-stokes-announcement/) | Позиция Института Клэя: «по-видимому, решена», процедура не завершена |
 | 30 | ✓ | King's College London, 27.10.2026 — [OpenAI's Navier-Stokes proof called into question](https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question) (препринт arXiv:2610.08144 от 06.10.2026) | Расхождение формальной и письменной версий доказательства |
-| 31 | ✓ | math.observer, просмотр 03.12.2026 — [статус задачи Навье–Стокса](https://math.observer/problems/navier-stokes-existence-and-smoothness/) (сторонний реестр; владелец не установлен) | 27 из 36 программ проверки; утверждение Бакмастера и Альпёге от 20.11 |
+| 31 | ✓ | math.observer, версия страницы от 03.12.2026, 04:44 UTC (в США было ещё 2 декабря) — [статус задачи Навье–Стокса](https://math.observer/problems/navier-stokes-existence-and-smoothness/) (сторонний реестр; владелец не установлен) | 27 из 36 программ проверки; утверждение Бакмастера и Альпёге от 20.11 |
 | 32 | ✓ | OpenAI, 06.10.2026 — [Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics/) | Выпуск математических результатов 6 октября |
 | 33 | ◐ | OpenAI — [журнал репозитория openai/math](https://github.com/openai/math/blob/main/history.md) (напрямую прочитана запись от 07.10; записи от 23–24.11 подтверждены пересказами) | Отзыв трёх рукописей 7 октября; записи от 23–24 ноября |
 | 34 | ✓ | Retraction Watch, 08.10.2026 — [OpenAI withdraws preprints](https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/) | 722 рукописи; три отозваны; половина без полного подтверждения; критика математиков |
@@ -52,7 +52,7 @@
 | 40 | ✓ | METR, 05.11.2026 — [Independent Assessment of AI R&D Acceleration at Anthropic](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | Ускорение прогресса моделей Anthropic в 1,9 раза (1,5–2,8); 1,4 у остальных; 80% за счёт ИИ |
 | 41 | ✓ | Anthropic, 09.11.2026 — [Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2) | Fable 5.2 и Mythos 5.2; цена $8/$40; ограничение способностей к разработке ИИ; защита от дистилляции для всех аккаунтов |
 | 42 | ✓ | OpenAI, 23.11.2026 — [GPT-6.2: AI self-improvement capabilities](https://deploymentsafety.openai.com/gpt-6-2-chatgpt/ai-self-improvement-capabilities); дата выхода GPT-6.2 — [SiliconANGLE, 17.11.2026](https://siliconangle.com/?p=854681) | Уровень «высокий» в самоулучшении и его определение; дата выхода GPT-6.2 |
-| 43 | ✓ | Dario Amodei, 30.11.2026 — [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | Отсрочка обучения на шесть недель; правило 14 дней; предложение о 60–90 днях; оценка полного самоулучшения |
+| 43 | ✓ | Dario Amodei, 30.11.2026 — [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | Отсрочка обучения минимум на шесть недель; правило 14 дней; предложение о 60–90 днях; оценка полного самоулучшения |
 | 44 | ✓ | OpenAI, 30.11.2026 — [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/) | Предложение о пределах для сверхинтеллекта; пауза в сентябре |
 | 45 | ✓ | TechCrunch, 30.11.2026 — [об эссе Амодеи](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/); [о заявлении OpenAI](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) | Детали заявлений Anthropic и OpenAI; возобновление обучения OpenAI 1 октября |
 | 46 | ✓ | NSA, FBI, CISA, 08.09.2026 — [предупреждение о дистилляции](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4592113/nsa-and-others-warn-china-based-ai-companies-are-distilling-us-frontier-ai-mode/) | Предупреждение АНБ, ФБР и CISA о дистилляции |
@@ -81,4 +81,4 @@
 
 ---
 
-© 2026 Алексей Кроль. Можно использовать как угодно; обязательно укажите автора и дайте ссылку на отчёт: https://github.com/alexeykrol/AI_report. Лицензия: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru).
+© 2026 Алексей Крол. Можно использовать как угодно; обязательно укажите автора и дайте ссылку на отчёт: https://github.com/alexeykrol/AI_report. Лицензия: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru).
