@@ -4,6 +4,7 @@
 !/.gitignore
 !/README.md
 !/README.ru.md
+!/LICENSE
 
 # Releases: every folder inside releases/ is published
 !/releases/

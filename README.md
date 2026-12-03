@@ -1,82 +1,123 @@
-<p align="right">
-  <a href="README.ru.md"><img src="https://img.shields.io/badge/Read_in-Russian-1f6feb?style=for-the-badge" alt="Русская версия"></a>
-</p>
+<p align="right"><a href="README.ru.md"><img src="https://img.shields.io/badge/Читать-По--русски-1f6feb?style=for-the-badge" alt="Читать: По-русски"></a></p>
 
-# AI Report: 2025 → 2026 → 2027
-
-**A fact-checked report on where artificial intelligence is going and who will control it.**
+<p align="center"><img src="releases/2026/images/banner_en.png" alt="Where is AI taking us?" width="900"></p>
 
 <!-- AUTO:STATUS:START -->
-Author: **Alexey Krol** · Data as of **December 2, 2026** · Version **4.2**
+<p align="center">
+<a href="#-all-releases-and-files"><img src="https://img.shields.io/badge/version-4.2-6C4CE0?style=for-the-badge" alt="version: 4.2"></a>
+<a href="#-all-releases-and-files"><img src="https://img.shields.io/badge/release-2026-FF6B57?style=for-the-badge" alt="release: 2026"></a>
+<img src="https://img.shields.io/badge/data_as_of-Dec_2_2026-14A7A0?style=for-the-badge" alt="data as of: Dec 2 2026">
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_4.0-2EA44F?style=for-the-badge" alt="license: CC BY 4.0"></a>
+<a href="releases/2026/sources.md"><img src="https://img.shields.io/badge/sources-65-F2A900?style=for-the-badge" alt="sources: 65"></a>
+</p>
 <!-- AUTO:STATUS:END -->
 
-## What this is
+## Read the report
 
-The report follows AI across three years: what happened in 2025, what changed in 2026, and what may happen in 2027. This first release covers the year 2026. New releases are planned every quarter.
+| I have… | Open this |
+|---|---|
+| ☕ **5 minutes** | **[The article](releases/2026/article.md)** · [PDF](releases/2026/AI_Report_2026_article_EN.pdf) |
+| 📚 **An hour** | **[The full report, 17 topics](releases/2026/dossier.md)** · [PDF](releases/2026/AI_Report_2026_EN.pdf) |
+| 🖼️ **A minute** | **[The pictures](#pictures)** |
 
-Its main idea, and what the data shows:
+## ⚡ The year in six facts
 
-| Year | Idea | What the data shows |
+| | What changed | Why it matters |
+|:---:|---|---|
+| 💰 | **$400 billion → about $730 billion.** Yearly spending by the biggest tech companies on data centers and equipment. The 2026 number is their plan, and it covers four companies instead of five. | AI is now one of the biggest construction projects on Earth. |
+| ⏱️ | **1 hour → up to 27 hours.** The length of a human task that AI finishes half the time in METR tests. The two tests used different tasks. | AI is being trusted with bigger jobs. But "half the time" is not "reliably". |
+| 🧑‍💻 | **61% of Americans aged 18–64** use generative AI. A year ago it was 54.5%. | It is an everyday tool now. |
+| 🌱 | **−4.2% in a year.** Jobs of people aged 22–25 in the work most exposed to AI. | Newcomers may be hit first. The cause is not proven. |
+| ⚡ | **40 of 41** local votes on new data centers in the U.S. went against them (preliminary count). | People are pushing back. |
+| 🚕 | **15 metro areas** with Waymo robotaxis, three times more than a year ago, says Waymo. | AI is driving out into the streets. |
+
+## 🧭 The main idea
+
+| Year | In short | Does the data agree? |
 |---|---|---|
-| 2025 | AI became available to many people | True for users, not for those who own the computing power |
-| 2026 | AI became an industry | True for infrastructure and AI labs, too early to say for the whole economy |
-| 2027 | A struggle for control | It already began in 2026; the 2027 forecast is that it will intensify |
+| **2025** | AI came to everyone | Yes for users. No for those who own the computers behind it. |
+| **2026** | AI became an industry | Yes for data centers and AI labs. Too early for the whole economy. |
+| **2027** | A fight over who controls it | It has already begun. Our forecast: it will get sharper. |
 
-Topics: energy and computing, chips and export controls, the US and China, AI models and prices, agents, business, jobs, science, AI that improves AI, cybersecurity, robots, military use, and scenarios for 2027.
+<a id="pictures"></a>
+
+## 🖼️ Pictures
+
+Click a picture to see it large. You may use any of them in your story: just credit the author and link to the report.
 
 <!-- AUTO:IMAGES:START -->
-<p align="center">
-  <img src="releases/2026/AI_trends_EN.png" alt="AI trends: 2025, 2026 and the 2027 scenario" width="760">
-</p>
+<table>
+<tr><td width="50%" valign="top"><b>Three years in one picture</b><br><a href="releases/2026/images/01_trajectory_en.png"><img src="releases/2026/images/01_trajectory_en.png" alt="Three years in one picture"></a></td><td width="50%" valign="top"><b>Money: who spends what</b><br><a href="releases/2026/images/02_capital_en.png"><img src="releases/2026/images/02_capital_en.png" alt="Money: who spends what"></a></td></tr>
+<tr><td width="50%" valign="top"><b>Electricity</b><br><a href="releases/2026/images/03_energy_en.png"><img src="releases/2026/images/03_energy_en.png" alt="Electricity"></a></td><td width="50%" valign="top"><b>How long a task AI can handle</b><br><a href="releases/2026/images/04_agents_en.png"><img src="releases/2026/images/04_agents_en.png" alt="How long a task AI can handle"></a></td></tr>
+<tr><td width="50%" valign="top"><b>Who uses AI</b><br><a href="releases/2026/images/05_adoption_en.png"><img src="releases/2026/images/05_adoption_en.png" alt="Who uses AI"></a></td><td width="50%" valign="top"><b>Jobs</b><br><a href="releases/2026/images/06_jobs_en.png"><img src="releases/2026/images/06_jobs_en.png" alt="Jobs"></a></td></tr>
+<tr><td width="50%" valign="top"><b>Business</b><br><a href="releases/2026/images/13_business_en.png"><img src="releases/2026/images/13_business_en.png" alt="Business"></a></td><td width="50%" valign="top"><b>Science</b><br><a href="releases/2026/images/07_science_en.png"><img src="releases/2026/images/07_science_en.png" alt="Science"></a></td></tr>
+<tr><td width="50%" valign="top"><b>AI helps build AI</b><br><a href="releases/2026/images/08_rsi_en.png"><img src="releases/2026/images/08_rsi_en.png" alt="AI helps build AI"></a></td><td width="50%" valign="top"><b>The U.S. and China</b><br><a href="releases/2026/images/09_geopolitics_en.png"><img src="releases/2026/images/09_geopolitics_en.png" alt="The U.S. and China"></a></td></tr>
+<tr><td width="50%" valign="top"><b>Who gets access</b><br><a href="releases/2026/images/11_access_en.png"><img src="releases/2026/images/11_access_en.png" alt="Who gets access"></a></td><td width="50%" valign="top"><b>Security</b><br><a href="releases/2026/images/14_security_en.png"><img src="releases/2026/images/14_security_en.png" alt="Security"></a></td></tr>
+<tr><td width="50%" valign="top"><b>Robots and robotaxis</b><br><a href="releases/2026/images/10_robots_en.png"><img src="releases/2026/images/10_robots_en.png" alt="Robots and robotaxis"></a></td><td width="50%" valign="top"><b>Three scenarios for 2027</b><br><a href="releases/2026/images/12_scenarios_en.png"><img src="releases/2026/images/12_scenarios_en.png" alt="Three scenarios for 2027"></a></td></tr>
+</table>
 
-<p align="center">
-  <img src="releases/2026/AI_charts_EN.png" alt="AI in numbers: facts and forecasts" width="760">
-</p>
+**Two big infographics:** [Trends](releases/2026/AI_trends_EN.png) · [Numbers](releases/2026/AI_charts_EN.png)
 <!-- AUTO:IMAGES:END -->
 
-## Releases
+## 📦 All releases and files
 
-To hear about new releases, click **Watch → Custom → Releases** at the top of the GitHub page.
+🔔 To hear about new releases, click **Watch → Custom → Releases** at the top of the GitHub page.
 
 <!-- AUTO:RELEASES:START -->
 ### 2026
 
-The texts are in Russian. The infographics are in Russian and English.
+| What | Read online | PDF | Word | Web page |
+|---|---|---|---|---|
+| **Article** | [Read](releases/2026/article.md) | [PDF](releases/2026/AI_Report_2026_article_EN.pdf) | [Word](releases/2026/AI_2025-2027_article_EN.docx) | [Download](releases/2026/AI_article_visual_EN.html) |
+| **Full report** | [Read](releases/2026/dossier.md) | [PDF](releases/2026/AI_Report_2026_EN.pdf) | [Word](releases/2026/AI_2025-2027_dossier_EN.docx) | [Download](releases/2026/AI_dossier_visual_EN.html) |
+| **65 sources** | [Read](releases/2026/sources.md) | — | [Word](releases/2026/AI_2025-2027_sources_EN.docx) | — |
+| **Not fully verified** | [Read](releases/2026/unverified.md) | [PDF](releases/2026/AI_Report_2026_EN.pdf) | [Word](releases/2026/AI_2025-2027_unverified_EN.docx) | — |
 
-| What | Files |
-|---|---|
-| **Article**: the short version | **[Read here](releases/2026/article.md)** · [Illustrated (HTML)](releases/2026/AI_article_visual.html) · [Plain (HTML)](releases/2026/AI_2025-2027_article.html) · [Word](releases/2026/AI_2025-2027_article.md.docx) |
-| **Dossier**: the full analysis, 17 sections | **[Read here](releases/2026/dossier.md)** · [Illustrated (HTML)](releases/2026/AI_dossier_visual.html) · [Plain (HTML)](releases/2026/AI_2025-2027_dossier.html) · [Word](releases/2026/AI_2025-2027_dossier.md.docx) |
-| **Sources**: all 65, with check status | **[Read here](releases/2026/sources.md)** · [Word](releases/2026/AI_2025-2027_sources.md.docx) |
-| **Not fully verified**: open questions | **[Read here](releases/2026/unverified.md)** · [Word](releases/2026/AI_2025-2027_unverified.md.docx) |
-| **Infographics** | English: [trends](releases/2026/AI_trends_EN.png), [charts](releases/2026/AI_charts_EN.png) · Russian: [trends](releases/2026/AI_trends_RU.png), [charts](releases/2026/AI_charts_RU.png) |
-
-To view an HTML file, download it and open it in a browser. Illustrations are built into the file.
+To view the web page file, download it and open it in a browser.
 <!-- AUTO:RELEASES:END -->
 
-## How it was made
+## 📰 For journalists and bloggers
 
-The author set the main idea. The draft then went through a six-step audit:
+Take the text, the numbers and the pictures. The license allows it, even for commercial use.
+
+**Copy this credit:**
+
+```text
+Alexey Krol, "AI Report: 2025 → 2026 → 2027", version 4.2, December 2026.
+https://github.com/alexeykrol/AI_report
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+```
+
+Before you quote a number, check three things:
+
+1. Is it a **fact**, an **estimate**, a **calculation** or a **scenario**? The full report says which.
+2. Is it on the list of [claims that could not be fully verified](releases/2026/unverified.md)?
+3. What does the [original source](releases/2026/sources.md) say?
+
+## 👥 Who made it
+
+| Contributor | What they did |
+|---|---|
+| 🧑 **[Alexey Krol](https://github.com/alexeykrol)** | Author. The main idea, the direction and the decision to publish |
+| 🤖 **ChatGPT-5** (OpenAI) | The main first versions |
+| 🤖 **Claude** (Anthropic) | Audit, fact-checking, rewriting, English translation and design |
+
+## 🔍 How we checked it
+
+<details>
+<summary><b>Six steps of checking</b></summary>
 
 1. **Inventory.** List every number, date, name and forecast.
-2. **Fact-checking.** Compare claims with sources and redo every calculation.
-3. **Logic.** Check that periods and methods are comparable and that conclusions follow from the data.
+2. **Facts.** Compare claims with sources and redo every calculation.
+3. **Logic.** Check that the periods and methods can be compared.
 4. **Language.** Rewrite the article for readers without technical training.
-5. **Infographics.** Rebuild the images and compare the Russian and English versions line by line.
-6. **Final read.** Match the numbers in the article and infographics with the dossier.
+5. **Infographics.** Rebuild the pictures and compare both languages line by line.
+6. **Final read.** Match the numbers in the article and pictures with the full report.
 
-**Every claim has a type:**
+</details>
 
-| Type | Meaning |
-|---|---|
-| Fact | A published result with a date |
-| Source estimate | A forecast or opinion of an organization |
-| Calculation | Our arithmetic on other people's data; the formula is shown |
-| Scenario | A conditional assumption about 2027 |
-
-Scenarios have no percentage probabilities, because there is no sound basis for such numbers.
-
-**How the sources were checked:**
+<details>
+<summary><b>How the sources were checked</b></summary>
 
 <!-- AUTO:SOURCES:START -->
 | Status | Sources |
@@ -87,22 +128,27 @@ Scenarios have no percentage probabilities, because there is no sound basis for 
 | Not reopened during the audit | 1 |
 <!-- AUTO:SOURCES:END -->
 
-## Limits
+</details>
 
-- **AI did the audit.** It was done by Anthropic's Claude model in one session, with no second independent reviewer. The report covers Anthropic, so there is a possible conflict of interest.
-- **No human editor checked the style.** The English infographic captions were translated by the model.
+<details>
+<summary><b>What to keep in mind</b></summary>
+
+- **AI did the audit.** It was done by Anthropic's Claude in one session. There was no second independent reviewer of the facts. The report covers Anthropic and OpenAI, whose models worked on it, so there is a possible conflict of interest.
+- **The English text was translated from Russian by AI.** A second AI check compared it with the Russian line by line. No human editor has checked it.
 - **The data for 2026 is incomplete.** Some figures come out later.
-- **Company claims about their own products** are not independent measurements.
+- **What companies say about their own products** is not an independent measurement.
 - **The 2026 mathematical results** had not passed expert review by the data date.
+- **The 2027 scenarios have no percentages:** there is no sound basis for such numbers.
 
-Claims that could not be fully verified are in a [separate file](releases/2026/unverified.md).
+</details>
 
-## Use it freely
+## ⚖️ License
 
-You may use this report in any way and include it anywhere: articles, talks, courses, videos, presentations, products.
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2EA44F?style=for-the-badge)](LICENSE)
 
-**One request: please credit the author, Alexey Krol.**
+© 2026 Alexey Krol. The report is under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Suggested credit:
+- ✅ **You may** copy, share, translate, change and sell it, and use it anywhere.
+- ❗ **You must** credit Alexey Krol, link to this report and to the license, and say if you changed something.
 
-> Alexey Krol, "AI Report: 2025 → 2026 → 2027", version 4.2, December 2026. https://github.com/alexeykrol/AI_report
+Quoted sources and company names belong to their owners.

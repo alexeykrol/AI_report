@@ -1,47 +1,54 @@
-# Утверждения, которые не удалось проверить полностью
+<p align="right"><a href="unverified.ru.md"><img src="https://img.shields.io/badge/Read_in-Russian-1f6feb?style=for-the-badge" alt="Russian"></a></p>
 
-**Автор: Алексей Кроль**
+# Claims That Could Not Be Fully Verified
 
-Срез: 2 декабря 2026 года. Номера источников — по реестру досье.
+**Author: Alexey Krol**
 
-## 1. Проверено только по перепечаткам или пересказам
+Data as of December 2, 2026. Source numbers follow the dossier's register.
 
-| Утверждение | Почему не проверено напрямую | Чем подтверждено | Что сделать |
+## 1. Verified only through reprints or secondhand accounts
+
+| Claim | Why it was not verified directly | What confirms it | What to do |
 |---|---|---|---|
-| IEA: 1000 ТВт·ч к 2030 году [3] | Страница отчёта не открылась | Текст в поисковой выдаче сайта IEA; S&P Global, 19.11.2026 | Открыть страницу вручную |
-| Планы капзатрат Alphabet ($195–205 млрд), Microsoft (≈$170 млрд), Meta ($135–145 млрд) [8] | Стенограммы звонков не открывались | Сводка Walnut с цитатами; план Amazon сверен по первичному отчёту | Сверить по отчётам компаний |
-| Reuters, 17.11 и 26.11.2026 [51–52] | Сайт закрыт для автоматического чтения | Перепечатка Daily Maverick; пересказы Bloomberg, Global Times | Открыть оригиналы |
-| Соглашения военного министерства США, 1,3 млн пользователей [60] | Страница не открылась | Текст в поисковой выдаче сайта; Washington Times, Dawn | Открыть страницу вручную |
-| Доказательство VP ≠ VNP от Anthropic [35] | GitHub закрыт для автоматического чтения | Несколько независимых пересказов с цитатами | Открыть репозиторий |
-| Записи OpenAI от 23–24 ноября о VP ≠ VNP, умножении матриц и линейном программировании [33] | Напрямую прочитана только запись от 7 октября | Пересказы со ссылкой на файл истории | Открыть файл вручную |
-| Challenger: 48 414 (январь–октябрь 2025) и 38 579 (май 2026) [22–23] | PDF не разобраны | Fortune, CFO Dive, Fox Business | Сверить по PDF |
-| Gemini 4 вышла в октябре [65]; GPT-6.2 — 17 ноября [42] | Первичные анонсы не открывались | AFP, SiliconANGLE; DeepMind упоминает Gemini 4 в публикации от 23.11 | Добавить ссылки на анонсы |
-| Зависимость от TSMC по AI Index [19] | Текст вывода отчёта не открылся | Общеизвестный факт; упоминание в пересказах отчёта | Сверить формулировку |
+| IEA: 1,000 TWh by 2030 [3] | The report page did not open | Text in search results for the IEA site; S&P Global, Nov. 19, 2026 | Open the page manually |
+| Capex plans of Alphabet ($195–205 billion), Microsoft (≈$170 billion), Meta ($135–145 billion) [8] | Call transcripts were not opened | Walnut summary with quotes; Amazon's plan was checked against the primary report | Check against company reports |
+| Reuters, Nov. 17 and Nov. 26, 2026 [51–52] | The site is closed to automated reading | Daily Maverick reprint; accounts by Bloomberg and Global Times | Open the originals |
+| U.S. Department of War agreements, 1.3 million users [60] | The page did not open | Text in search results for the site; Washington Times, Dawn | Open the page manually |
+| Anthropic's proof of VP ≠ VNP [35] | GitHub is closed to automated reading | Several independent accounts with quotes | Open the repository |
+| OpenAI's November 23–24 entries on VP ≠ VNP, matrix multiplication, and linear programming [33] | Only the October 7 entry was read directly | Accounts citing the history file | Open the file manually |
+| Challenger: 48,414 (January–October 2025) and 38,579 (May 2026) [22–23] | The PDFs were not parsed | Fortune, CFO Dive, Fox Business | Check against the PDFs |
+| Gemini 4 was released in October [65]; GPT-6.2 on November 17 [42] | The primary announcements were not opened | AFP, SiliconANGLE; DeepMind mentions Gemini 4 in a Nov. 23 publication | Add links to the announcements |
+| Dependence on TSMC according to the AI Index [19] | The text of the report's finding did not open | Common knowledge; mentioned in accounts of the report | Check the wording |
 
-## 2. Заявления производителей без независимого измерения
+## 2. Vendor claims without independent measurement
 
-- Anthropic: объём данных, собираемых при дистилляции, сокращён на 90–99% [47].
-- Anthropic: Mythos Preview нашла тысячи серьёзных уязвимостей [54].
-- OpenAI: доля задач без вмешательства человека выросла с 23% до 46% [13].
-- OpenAI: результаты проектирования белков [36].
-- OpenAI: уровень «высокий» в самоулучшении по собственной шкале [42].
-- Waymo: число агломераций утроено до 15 [58].
-- METR о моделях Anthropic: оценка независимая, но большая часть доказательств не раскрыта [40].
+- Anthropic: the volume of data collected through distillation was cut by 90–99% [47].
+- Anthropic: Mythos Preview found thousands of serious vulnerabilities [54].
+- OpenAI: the share of tasks done without human intervention rose from 23% to 46% [13].
+- OpenAI: protein design results [36].
+- OpenAI: "high" level in self-improvement on its own scale [42].
+- Waymo: the number of metro areas tripled to 15 [58].
+- METR on Anthropic's models: the assessment is independent, but most of the evidence has not been disclosed [40].
 
-## 3. Не воспроизводится или не установлено
+## 3. Not reproducible or not established
 
-- **Июль 2027 года в экстраполяции METR.** От 27 до 200 часов при удвоении за 110 дней — около десяти месяцев, то есть осень 2027-го. METR не указывает точку отсчёта. В текстах дата приведена как оценка METR.
-- **Пять агломераций Waymo в 2025 году.** Получено делением 15 на 3; сама компания прежнее число не называет.
-- **40 из 41 голосования о дата-центрах.** Предварительный подсчёт на 7 ноября; окончательные итоги не сверялись.
-- **Итоги встречи Трампа и Си Цзиньпина 19 ноября** в части чипов не установлены.
-- **Статус доказательств.** Задача Навье–Стокса, VP ≠ VNP, показатель умножения матриц: экспертных заключений нет.
-- **Разрыв между внутренними и публичными моделями лабораторий.** Независимых измерений нет.
-- **Владелец сайта math.observer** не установлен; сайт использован только для числа программ проверки.
-- **Дата публикации IEA 16.04.2026** на странице не отображается; указано «апрель 2026».
+- **July 2027 in METR's extrapolation.** Going from 27 to 200 hours with a doubling time of 110 days takes about ten months, which means fall 2027. METR does not state its starting point. The texts present the date as METR's estimate.
+- **Five Waymo metro areas in 2025.** Obtained by dividing 15 by 3; the company itself does not give the earlier number.
+- **40 out of 41 votes on data centers.** A preliminary count as of November 7; the final results were not checked.
+- **The outcome of the November 19 meeting between Trump and Xi Jinping** regarding chips has not been established.
+- **Status of the proofs.** The Navier–Stokes problem, VP ≠ VNP, the matrix multiplication exponent: there are no expert conclusions.
+- **The gap between labs' internal and public models.** There are no independent measurements.
+- **The owner of the math.observer site** has not been established; the site was used only for the number of verification programs.
+- **The IEA publication date of April 16, 2026** is not shown on the page; "April 2026" is given.
 
-## 4. Не использовано
+## 4. Not used
 
-- Пост в X, указанный автором в прежней версии: содержание недоступно.
-- Associated Press, 01.05.2026 [62]: сайт закрыт; сведения взяты из других источников.
-- Прежняя оценка итога года по сокращениям (124–146 тыс.): удалена как необоснованная.
-- Цифра «70% организаций используют генеративный ИИ»: в источнике два разных значения.
+- A post on X cited by the author in an earlier version: the content is unavailable.
+- Associated Press, May 1, 2026 [62]: the site is closed; the information was taken from other sources.
+- The earlier estimate of the full-year total for job cuts (124–146 thousand): removed as unsupported.
+- The figure "70% of organizations use generative AI": the source contains two different values.
+
+
+---
+
+© 2026 Alexey Krol. Free to use with credit and a link to the report: https://github.com/alexeykrol/AI_report. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). English translation by AI.
