@@ -1,0 +1,17 @@
+# Public repository: official releases only.
+# Everything else is ignored by default.
+/*
+!/.gitignore
+!/README.md
+!/README.ru.md
+
+# Releases: every folder inside releases/ is published
+!/releases/
+
+# Never published, even inside a release
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+.claude/
